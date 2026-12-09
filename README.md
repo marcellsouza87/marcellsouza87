@@ -1,4 +1,4 @@
-<h1>👋 &nbsp;Hey, I'm Marcell Souza, infrastructure cloud engineer!</h1>
+<h1>👋 &nbsp;Hey, I'm Marcell de Souza, infrastructure cloud engineer!</h1>
 <p align="center">
 <a href="https://www.linkedin.com/in/marcell-souza-06864a93/">
 <img src="https://img.shields.io/badge/-My%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
