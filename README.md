@@ -3,7 +3,7 @@
 <a href="https://www.linkedin.com/in/marcell-souza-06864a93/">
 <img src="https://img.shields.io/badge/-My%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/msouza87">
+<a href="https://github.com/marcellsouza87">
 <img src="https://img.shields.io/badge/github-repo-blue?logo=github"/>
 </a>
 
